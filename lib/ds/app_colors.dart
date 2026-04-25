@@ -10,4 +10,7 @@ class AppColors {
   static const Color backgroundAlt = Color(0xFF2D1B3D);
   static const Color text = Color(0xFFFFE6A7);
   static const Color accent = Color(0xFF39FF14);
+  static const Color enemy = Color(0xFFE32D2D);
+  static const Color fieldDark = Color(0xFF150818);
+  static const Color fieldMid = Color(0xFF2A1530);
 }
